@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #e9e4d4;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 24px 14px;
+}
+
+#root {
+  width: 100%;
+  max-width: 640px;
+}
